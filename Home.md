@@ -1,1 +1,1 @@
-Welcome to the SamsungNDC wiki!
+Welcome to the Samsung NDC-API wiki!
