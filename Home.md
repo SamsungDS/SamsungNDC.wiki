@@ -16,7 +16,7 @@ Complete API reference including typedefs, enumerations, and function signatures
 - [Enumerations](https://github.com/SamsungDS/SamsungNDC/wiki/1.-NDC-API-Reference#12-enumerations) — `NDCresult_enum`, `NDCdevice_attr_enum`
 - [Functions](https://github.com/SamsungDS/SamsungNDC/wiki/1.-NDC-API-Reference#13-functions) — all 17 NDC API functions with parameters and return codes
 
-### [2. Getting Started with NDC API](Getting-Started)
+### [2. Getting Started with NDC API](https://github.com/SamsungDS/SamsungNDC/wiki/2.-Getting-Started-with-NDC-API)
 
 Step-by-step guide to using the NDC API, from platform initialization through resource cleanup.
 
