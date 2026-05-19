@@ -8,7 +8,7 @@ Welcome to the NDC API documentation. This wiki covers everything you need to de
 
 ## Table of Contents
 
-### [1. NDC API Reference](NDC-API-Reference)
+### [1. NDC API Reference](https://github.com/SamsungDS/SamsungNDC/wiki/1.-NDC-API-Reference)
 
 Complete API reference including typedefs, enumerations, and function signatures.
 
