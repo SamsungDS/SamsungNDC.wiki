@@ -27,7 +27,7 @@ Step-by-step guide to using the NDC API, from platform initialization through re
 - Kernel launch and resource release
 - Error exception handling
 
-### [3. Kernel Implementation Guide](Kernel-Implementation-Guide)
+### [3. Kernel Implementation Guide](https://github.com/SamsungDS/SamsungNDC/wiki/3.-Kernel-Implementation-Guide)
 
 How to write kernels that run on the NDC device, including argument mapping with `MMAP_KERNEL_ARGS` and cache synchronization.
 
