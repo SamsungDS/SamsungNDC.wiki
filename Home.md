@@ -1,9 +1,6 @@
 # NDC API Documentation
 
 > Based on `include/ndc.h`
-
-Welcome to the NDC API documentation. This wiki covers everything you need to develop applications that offload computation to NDC (Near-Data Computing) devices.
-
 -----
 
 ## Table of Contents
